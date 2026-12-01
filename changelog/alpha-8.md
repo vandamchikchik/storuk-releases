@@ -27,7 +27,6 @@ breaking: yes
 - [engine-api] `base.task.list <chain>|all <state>|all` (kind, chain, converter, asset, state, since, ticks, waits, run, reason, held), `storuk tasks`; `base.memory.get` (limit, used, over); `chain.wait` lists running runs
 - [base] a failure carries the reason the converter said before it (`warn` text) in `base.failed.list`, notes and problems; run scope `base.run` (chain, converter, input, run stamp); `[loops] run_warn_ms` (default 30000): a run older than this warns once
 - [script] schedule `present` (after the frame group's propagation); component `DrawnPose` (world pose drawn this frame, read-only)
-- [preset] `converters` preset opens through `storuk new --preset converters`
 ## changed
 - [base] `storuk failed` / `base.failed.list`: lists tasks that are stopped and can run again; one retry verb with filters
 - [engine-api] `lang.schedule.list`: three schedules -> four (`startup`, `fixed`, `frame`, `present`)
